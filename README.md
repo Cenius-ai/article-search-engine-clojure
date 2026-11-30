@@ -37,7 +37,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-Clojure project, delivered as a complete runnable codebase (29 files). Top-level layout: `data/`, `resources/`, `src/`, `test/`. `install.sh` wires up dependencies and loads seed records; after it runs the app has real data to show. Full setup details: [`INSTALL.md`](INSTALL.md).
+Clojure project, delivered as a complete runnable codebase (15 files). Top-level layout: `data/`, `resources/`, `src/`, `test/`. `install.sh` wires up dependencies and loads seed records; after it runs the app has real data to show. Full setup details: [`INSTALL.md`](INSTALL.md).
 
 ## Usage guide
 
